@@ -184,12 +184,12 @@ Sapling is part of the [os-eco](https://github.com/jayminwest/os-eco) AI agent t
 ## Development
 
 ```bash
-git clone https://github.com/jayminwest/sapling.git
-cd sapling
-bun install
-bun test                  # 792 tests across 39 files (2451 expect() calls)
-bun run lint              # Biome linting
-bun run typecheck         # TypeScript strict check
+# From this repository root, enter the shared Home development environment.
+devenv shell
+bun install --frozen-lockfile
+bun test
+bun run lint
+bun run typecheck
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for development guidelines.
